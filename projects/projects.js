@@ -194,4 +194,11 @@ const PROJECTS = [
     url: "https://chromewebstore.google.com/detail/modal-remover-scroll-unlo/kjbochfncggbiaohfmakiiefhfimepki",
     repo: "https://github.com/azrafe7/modal-unlocker"
   },
+  {
+    name: "PDF Signer",
+    description: "Privacy friendly PDF filler. Add signatures (with BG removal), text, drawings, photos. All files stay on the device.",
+    images: ["assets/pdfsigner_00.jpg", "assets/pdfsigner_01.jpg", "assets/pdfsigner_02.jpg", ],
+    url: "https://pdfsigner.onrender.com/",
+    repo: "https://github.com/azrafe7/pdf-sign"
+  },
 ];
