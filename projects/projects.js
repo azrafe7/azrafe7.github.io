@@ -112,8 +112,8 @@ const PROJECTS = [
   },
   {
     name: "Black & White Web (Chrome Extension)",
-    description: "Browse the Web in Black & White.",
-    images: ["assets/B&W_Web_00.jpg", ],
+    description: "Browse the Web in Black & White. With advanced settings for custom filters (invert/blur/contrast/sepia/etc. - even SVG filters)",
+    images: ["assets/B&W_Web_00.jpg", "assets/B&W_Web_01.jpg", ],
     url: "https://chromewebstore.google.com/detail/black-white-web/eeghanoecgfjjflojdbjhmdpcdjceldh",
     repo: "https://github.com/azrafe7/blackAndWhiteWeb"
   },
