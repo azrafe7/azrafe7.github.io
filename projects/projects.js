@@ -201,4 +201,11 @@ const PROJECTS = [
     url: "https://pdfsigner.onrender.com/",
     repo: "https://github.com/azrafe7/pdf-sign"
   },
+  {
+    name: "CSS Filter Tester",
+    description: "Test standard CSS effects or custom SVG filters in real-time.",
+    images: ["assets/filter_tester_00.jpg", ],
+    url: "https://azrafe7.github.io/filter_tester/filter_tester.html",
+    repo: "https://github.com/azrafe7/azrafe7.github.io"
+  },
 ];
